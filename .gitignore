@@ -1,0 +1,34 @@
+# Terraform plugin cache
+**/.terraform/*
+.terraform.lock.hcl
+
+# State files - CONTAIN PRIVATE KEYS IN PLAINTEXT
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+crash.log
+crash.*.log
+
+# Variable files
+*.tfvars
+*.tfvars.json
+!example.tfvars
+
+# SSH private keys
+*.pem
+*.key
+
+# CLI config
+.terraformrc
+terraform.rc
+
+# Plans
+*.tfplan
+plan.out
+
+# OS and editor
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
