@@ -32,3 +32,4 @@ plan.out
 *~
 .idea/
 .vscode/
+*.bak
